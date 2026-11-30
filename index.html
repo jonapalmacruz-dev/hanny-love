@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7b263f">
+  <title>24 sorpresas para Hanny ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">UNA TEMPORADA LLENA DE DETALLES</p>
+      <h1>24 sorpresas<br><em>para Hanny</em></h1>
+      <p class="intro">Un pequeño detalle para hacer especial cada día.<br>Abre una ventanita y descubre lo que hay dentro. ♡</p>
+      <div class="ornament" aria-hidden="true"><span></span> ❦ <span></span></div>
+      <p class="progress-copy" id="progress-copy">Has descubierto 0 de 24 sorpresas</p>
+      <div class="progress-track" role="progressbar" aria-label="Sorpresas descubiertas" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0" id="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </header>
+
+    <section class="calendar" aria-label="Calendario de Adviento">
+      <div class="calendar-grid" id="calendar-grid"></div>
+    </section>
+
+    <footer>
+      <p>Hecho con cariño, especialmente para ti, Hanny.</p>
+      <span>Que cada día te regale un motivo para sonreír. ♡</span>
+    </footer>
+  </main>
+
+  <div class="modal" id="surprise-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-day">
+    <div class="modal-backdrop" data-close="true"></div>
+    <article class="modal-card">
+      <button class="close-button" id="close-modal" aria-label="Cerrar">×</button>
+      <p class="modal-kicker">UNA SORPRESA PARA TI</p>
+      <div class="modal-heart" aria-hidden="true">♡</div>
+      <p class="modal-day" id="modal-day">DÍA 1</p>
+      <h2 id="modal-title">Una pequeña sorpresa</h2>
+      <p class="modal-message" id="modal-message"></p>
+      <p class="modal-signature">Con cariño ♡</p>
+      <button class="done-button" id="done-button">Guardar este momento</button>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
